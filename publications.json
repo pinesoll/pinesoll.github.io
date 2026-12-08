@@ -9,7 +9,8 @@
     "selected": true,
     "links": {
       "openreview": "https://openreview.net/forum?id=SYRIV6HTPU",
-      "neurips": "https://neurips.cc/virtual/2026/loc/sydney/168226"
+      "neurips": "https://neurips.cc/virtual/2026/loc/sydney/168226",
+      "poster": "assets/poster-aiwild2026.pdf"
     },
     "note": "Poster",
     "_todo": "Add links.arxiv once the paper is on arXiv."
