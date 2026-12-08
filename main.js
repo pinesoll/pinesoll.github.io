@@ -3,7 +3,7 @@
 
   // Author name to highlight in bold (prefix match, so "Yoonsol Jung*" also works).
   const MY_NAME = "Yoonsol Jung";
-  const LINK_LABELS = { paper: "Paper", arxiv: "arXiv", code: "Code", poster: "Poster" };
+  const LINK_LABELS = { paper: "Paper", openreview: "OpenReview", neurips: "NeurIPS", arxiv: "arXiv", code: "Code", poster: "Poster" };
   const TYPE_LABELS = { conference: "Conference", workshop: "Workshop", journal: "Journal", preprint: "Preprint" };
 
   const state = { view: "selected", area: null, pubs: [] };
